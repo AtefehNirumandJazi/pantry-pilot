@@ -1,0 +1,2380 @@
+{
+  "contract_version": 1,
+  "model": "Class_Diagram",
+  "base_url": {
+    "env": "VITE_API_URL",
+    "default": "http://localhost:8000"
+  },
+  "trailing_slash": true,
+  "errors": [
+    {
+      "status": "4xx/5xx raised by a route",
+      "body": {
+        "error": "str",
+        "message": "str | object",
+        "detail": "str | object"
+      }
+    },
+    {
+      "status": "422 request validation",
+      "body": {
+        "detail": "[{loc: (str | int)[], msg: str, type: str}]"
+      }
+    },
+    {
+      "status": "500 unhandled exception",
+      "body": "text: Internal Server Error"
+    }
+  ],
+  "enums": {},
+  "links": {},
+  "entities": [
+    {
+      "name": "DietaryLabel",
+      "path": "/dietarylabel/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "createdAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "description",
+          "type": "str",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "updatedAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "description",
+          "type": "str",
+          "many": false,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "recipes",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        }
+      ],
+      "detailed": [
+        {
+          "name": "recipes",
+          "type": "Recipe",
+          "many": true,
+          "nullable": false
+        }
+      ],
+      "record_ids": [
+        {
+          "name": "recipe_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "Ingredient",
+      "path": "/ingredient/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "ingredient_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "alternateNames",
+          "type": "str",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "createdAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "defaultUnit",
+          "type": "str",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "updatedAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "pantryItems_id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "alternateNames",
+          "type": "str",
+          "many": false,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "defaultUnit",
+          "type": "str",
+          "many": false,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "pantryItems",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "recipeIngredientEntries",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        }
+      ],
+      "detailed": [
+        {
+          "name": "pantryItems",
+          "type": "PantryItem",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "recipeIngredientEntries",
+          "type": "RecipeIngredient",
+          "many": true,
+          "nullable": false
+        }
+      ],
+      "record_ids": [
+        {
+          "name": "recipeIngredientEntries_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "MealPlan",
+      "path": "/mealplan/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "mealplan_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "weekStartDate",
+          "type": "date",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "weekStartDate",
+          "type": "date",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "plannedMeals",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        }
+      ],
+      "detailed": [
+        {
+          "name": "plannedMeals",
+          "type": "PlannedMeal",
+          "many": true,
+          "nullable": false
+        }
+      ],
+      "record_ids": [
+        {
+          "name": "plannedMeals_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "PantryItem",
+      "path": "/pantryitem/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "pantryitem_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "expiryDate",
+          "type": "date",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "quantity",
+          "type": "float",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "expiryDate",
+          "type": "date",
+          "many": false,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "quantity",
+          "type": "float",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "ingredient",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        }
+      ],
+      "detailed": [
+        {
+          "name": "ingredient",
+          "type": "Ingredient",
+          "many": true,
+          "nullable": false
+        }
+      ],
+      "record_ids": [
+        {
+          "name": "ingredient_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "PlannedMeal",
+      "path": "/plannedmeal/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "plannedmeal_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "date",
+          "type": "date",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "mealPlan_id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "plannedMealRecipe_id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "date",
+          "type": "date",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "mealPlan",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "plannedMealRecipe",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        }
+      ],
+      "detailed": [
+        {
+          "name": "mealPlan",
+          "type": "MealPlan",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "plannedMealRecipe",
+          "type": "Recipe",
+          "many": false,
+          "nullable": true
+        }
+      ],
+      "record_ids": []
+    },
+    {
+      "name": "Recipe",
+      "path": "/recipe/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "instructions",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "preparationTime",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "instructions",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "preparationTime",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "dietaryLabels",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "plannedMeals",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        },
+        {
+          "name": "recipeIngredients",
+          "type": "int",
+          "many": true,
+          "nullable": true,
+          "required": false
+        }
+      ],
+      "detailed": [
+        {
+          "name": "dietaryLabels",
+          "type": "DietaryLabel",
+          "many": true,
+          "nullable": false
+        },
+        {
+          "name": "plannedMeals",
+          "type": "PlannedMeal",
+          "many": true,
+          "nullable": false
+        },
+        {
+          "name": "recipeIngredients",
+          "type": "RecipeIngredient",
+          "many": true,
+          "nullable": false
+        }
+      ],
+      "record_ids": [
+        {
+          "name": "dietarylabel_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        },
+        {
+          "name": "plannedMeals_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        },
+        {
+          "name": "recipeIngredients_ids",
+          "type": "int",
+          "many": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "name": "RecipeIngredient",
+      "path": "/recipeingredient/",
+      "primary_key": "id",
+      "id_type": "int",
+      "key": [
+        {
+          "name": "recipeingredient_id",
+          "type": "int"
+        }
+      ],
+      "abstract": false,
+      "read_only": false,
+      "association_class": false,
+      "read": [
+        {
+          "name": "id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "createdAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "quantity",
+          "type": "float",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "updatedAt",
+          "type": "datetime",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "ingredient_id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        },
+        {
+          "name": "recipe_id",
+          "type": "int",
+          "many": false,
+          "nullable": false
+        }
+      ],
+      "write": [
+        {
+          "name": "quantity",
+          "type": "float",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "ingredient",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        },
+        {
+          "name": "recipe",
+          "type": "int",
+          "many": false,
+          "nullable": false,
+          "required": true
+        }
+      ],
+      "detailed": [
+        {
+          "name": "ingredient",
+          "type": "Ingredient",
+          "many": false,
+          "nullable": true
+        },
+        {
+          "name": "recipe",
+          "type": "Recipe",
+          "many": false,
+          "nullable": true
+        }
+      ],
+      "record_ids": []
+    }
+  ],
+  "routes": [
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/dietarylabel/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "DietaryLabel",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/dietarylabel/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/dietarylabel/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "DietaryLabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "search",
+      "method": "GET",
+      "path": "/dietarylabel/search/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "description",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "DietaryLabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/dietarylabel/{dietarylabel_id}/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "DietaryLabel",
+        "key": "dietarylabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/dietarylabel/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "DietaryLabel"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "DietaryLabel",
+        "key": "dietarylabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/dietarylabel/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "DietaryLabel"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/dietarylabel/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/dietarylabel/{dietarylabel_id}/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "DietaryLabel"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "DietaryLabel",
+        "key": "dietarylabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/dietarylabel/{dietarylabel_id}/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "DietaryLabel"
+      }
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "relation",
+      "op": "add",
+      "method": "POST",
+      "path": "/dietarylabel/{dietarylabel_id}/recipes/{recipe_id}/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        },
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "message"
+      },
+      "end": "recipes",
+      "target": "Recipe"
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "relation",
+      "op": "remove",
+      "method": "DELETE",
+      "path": "/dietarylabel/{dietarylabel_id}/recipes/{recipe_id}/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        },
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "message"
+      },
+      "end": "recipes",
+      "target": "Recipe"
+    },
+    {
+      "entity": "DietaryLabel",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/dietarylabel/{dietarylabel_id}/recipes/",
+      "path_params": [
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "Recipe",
+        "key": "recipes",
+        "owner_key": "dietarylabel_id"
+      },
+      "end": "recipes",
+      "target": "Recipe"
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/ingredient/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "Ingredient",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/ingredient/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/ingredient/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "Ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "search",
+      "method": "GET",
+      "path": "/ingredient/search/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "alternateNames",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        },
+        {
+          "name": "defaultUnit",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "Ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/ingredient/{ingredient_id}/",
+      "path_params": [
+        {
+          "name": "ingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Ingredient",
+        "key": "ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/ingredient/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "Ingredient"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Ingredient",
+        "key": "ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/ingredient/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "Ingredient"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/ingredient/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/ingredient/{ingredient_id}/",
+      "path_params": [
+        {
+          "name": "ingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "Ingredient"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Ingredient",
+        "key": "ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/ingredient/{ingredient_id}/",
+      "path_params": [
+        {
+          "name": "ingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "Ingredient"
+      }
+    },
+    {
+      "entity": "Ingredient",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/ingredient/{ingredient_id}/recipeIngredientEntries/",
+      "path_params": [
+        {
+          "name": "ingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "RecipeIngredient",
+        "key": "recipeIngredientEntries",
+        "owner_key": "ingredient_id"
+      },
+      "end": "recipeIngredientEntries",
+      "target": "RecipeIngredient"
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/mealplan/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "MealPlan",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/mealplan/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/mealplan/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "MealPlan"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/mealplan/{mealplan_id}/",
+      "path_params": [
+        {
+          "name": "mealplan_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "MealPlan",
+        "key": "mealplan"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/mealplan/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "MealPlan"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "MealPlan",
+        "key": "mealplan"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/mealplan/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "MealPlan"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/mealplan/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/mealplan/{mealplan_id}/",
+      "path_params": [
+        {
+          "name": "mealplan_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "MealPlan"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "MealPlan",
+        "key": "mealplan"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/mealplan/{mealplan_id}/",
+      "path_params": [
+        {
+          "name": "mealplan_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "MealPlan"
+      }
+    },
+    {
+      "entity": "MealPlan",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/mealplan/{mealplan_id}/plannedMeals/",
+      "path_params": [
+        {
+          "name": "mealplan_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "PlannedMeal",
+        "key": "plannedMeals",
+        "owner_key": "mealplan_id"
+      },
+      "end": "plannedMeals",
+      "target": "PlannedMeal"
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/pantryitem/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "PantryItem",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/pantryitem/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/pantryitem/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "PantryItem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "search",
+      "method": "GET",
+      "path": "/pantryitem/search/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "quantity",
+          "type": "float",
+          "default": null,
+          "match": "equals"
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "PantryItem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/pantryitem/{pantryitem_id}/",
+      "path_params": [
+        {
+          "name": "pantryitem_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "PantryItem",
+        "key": "pantryitem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/pantryitem/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "PantryItem"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "PantryItem",
+        "key": "pantryitem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/pantryitem/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "PantryItem"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/pantryitem/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/pantryitem/{pantryitem_id}/",
+      "path_params": [
+        {
+          "name": "pantryitem_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "PantryItem"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "PantryItem",
+        "key": "pantryitem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/pantryitem/{pantryitem_id}/",
+      "path_params": [
+        {
+          "name": "pantryitem_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "PantryItem"
+      }
+    },
+    {
+      "entity": "PantryItem",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/pantryitem/{pantryitem_id}/ingredient/",
+      "path_params": [
+        {
+          "name": "pantryitem_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "Ingredient",
+        "key": "ingredient",
+        "owner_key": "pantryitem_id"
+      },
+      "end": "ingredient",
+      "target": "Ingredient"
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/plannedmeal/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "PlannedMeal",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/plannedmeal/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/plannedmeal/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "PlannedMeal"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/plannedmeal/{plannedmeal_id}/",
+      "path_params": [
+        {
+          "name": "plannedmeal_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "PlannedMeal",
+        "key": "plannedmeal"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/plannedmeal/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "PlannedMeal"
+      },
+      "response": {
+        "kind": "record",
+        "entity": "PlannedMeal"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/plannedmeal/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "PlannedMeal"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/plannedmeal/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/plannedmeal/{plannedmeal_id}/",
+      "path_params": [
+        {
+          "name": "plannedmeal_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "PlannedMeal"
+      },
+      "response": {
+        "kind": "record",
+        "entity": "PlannedMeal"
+      }
+    },
+    {
+      "entity": "PlannedMeal",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/plannedmeal/{plannedmeal_id}/",
+      "path_params": [
+        {
+          "name": "plannedmeal_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "PlannedMeal"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/recipe/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "Recipe",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/recipe/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/recipe/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "Recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "search",
+      "method": "GET",
+      "path": "/recipe/search/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "instructions",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        },
+        {
+          "name": "name",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        },
+        {
+          "name": "preparationTime",
+          "type": "int",
+          "default": null,
+          "match": "equals"
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "Recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/recipe/{recipe_id}/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Recipe",
+        "key": "recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/recipe/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "Recipe"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Recipe",
+        "key": "recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/recipe/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "Recipe"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/recipe/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/recipe/{recipe_id}/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "Recipe"
+      },
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "Recipe",
+        "key": "recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/recipe/{recipe_id}/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "Recipe"
+      }
+    },
+    {
+      "entity": "Recipe",
+      "group": "relation",
+      "op": "add",
+      "method": "POST",
+      "path": "/recipe/{recipe_id}/dietaryLabels/{dietarylabel_id}/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        },
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "message"
+      },
+      "end": "dietaryLabels",
+      "target": "DietaryLabel"
+    },
+    {
+      "entity": "Recipe",
+      "group": "relation",
+      "op": "remove",
+      "method": "DELETE",
+      "path": "/recipe/{recipe_id}/dietaryLabels/{dietarylabel_id}/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        },
+        {
+          "name": "dietarylabel_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "message"
+      },
+      "end": "dietaryLabels",
+      "target": "DietaryLabel"
+    },
+    {
+      "entity": "Recipe",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/recipe/{recipe_id}/dietaryLabels/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "DietaryLabel",
+        "key": "dietaryLabels",
+        "owner_key": "recipe_id"
+      },
+      "end": "dietaryLabels",
+      "target": "DietaryLabel"
+    },
+    {
+      "entity": "Recipe",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/recipe/{recipe_id}/plannedMeals/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "PlannedMeal",
+        "key": "plannedMeals",
+        "owner_key": "recipe_id"
+      },
+      "end": "plannedMeals",
+      "target": "PlannedMeal"
+    },
+    {
+      "entity": "Recipe",
+      "group": "relation",
+      "op": "list",
+      "method": "GET",
+      "path": "/recipe/{recipe_id}/recipeIngredients/",
+      "path_params": [
+        {
+          "name": "recipe_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "related",
+        "entity": "RecipeIngredient",
+        "key": "recipeIngredients",
+        "owner_key": "recipe_id"
+      },
+      "end": "recipeIngredients",
+      "target": "RecipeIngredient"
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "list",
+      "method": "GET",
+      "path": "/recipeingredient/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "RecipeIngredient",
+        "detailed": "records_detailed"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "count",
+      "method": "GET",
+      "path": "/recipeingredient/count/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "count"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "page",
+      "method": "GET",
+      "path": "/recipeingredient/paginated/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "skip",
+          "type": "int",
+          "default": 0
+        },
+        {
+          "name": "limit",
+          "type": "int",
+          "default": 100
+        },
+        {
+          "name": "detailed",
+          "type": "bool",
+          "default": false
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "page",
+        "entity": "RecipeIngredient"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "search",
+      "method": "GET",
+      "path": "/recipeingredient/search/",
+      "path_params": [],
+      "query": [
+        {
+          "name": "quantity",
+          "type": "float",
+          "default": null,
+          "match": "equals"
+        },
+        {
+          "name": "unit",
+          "type": "str",
+          "default": null,
+          "match": "contains"
+        }
+      ],
+      "body": null,
+      "response": {
+        "kind": "records",
+        "entity": "RecipeIngredient"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "get",
+      "method": "GET",
+      "path": "/recipeingredient/{recipeingredient_id}/",
+      "path_params": [
+        {
+          "name": "recipeingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "wrapped_record",
+        "entity": "RecipeIngredient",
+        "key": "recipeingredient"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "create",
+      "method": "POST",
+      "path": "/recipeingredient/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "RecipeIngredient"
+      },
+      "response": {
+        "kind": "record",
+        "entity": "RecipeIngredient"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "bulkCreate",
+      "method": "POST",
+      "path": "/recipeingredient/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "create_list",
+        "entity": "RecipeIngredient"
+      },
+      "response": {
+        "kind": "bulk_create",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "bulkDelete",
+      "method": "DELETE",
+      "path": "/recipeingredient/bulk/",
+      "path_params": [],
+      "query": [],
+      "body": {
+        "kind": "id_list",
+        "type": "int"
+      },
+      "response": {
+        "kind": "bulk_delete",
+        "id_type": "int"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "update",
+      "method": "PUT",
+      "path": "/recipeingredient/{recipeingredient_id}/",
+      "path_params": [
+        {
+          "name": "recipeingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": {
+        "kind": "create",
+        "entity": "RecipeIngredient"
+      },
+      "response": {
+        "kind": "record",
+        "entity": "RecipeIngredient"
+      }
+    },
+    {
+      "entity": "RecipeIngredient",
+      "group": "crud",
+      "op": "delete",
+      "method": "DELETE",
+      "path": "/recipeingredient/{recipeingredient_id}/",
+      "path_params": [
+        {
+          "name": "recipeingredient_id",
+          "type": "int"
+        }
+      ],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "record",
+        "entity": "RecipeIngredient"
+      }
+    },
+    {
+      "entity": null,
+      "group": "system",
+      "op": "root",
+      "method": "GET",
+      "path": "/",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "info"
+      }
+    },
+    {
+      "entity": null,
+      "group": "system",
+      "op": "health",
+      "method": "GET",
+      "path": "/health",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "health"
+      }
+    },
+    {
+      "entity": null,
+      "group": "system",
+      "op": "statistics",
+      "method": "GET",
+      "path": "/statistics",
+      "path_params": [],
+      "query": [],
+      "body": null,
+      "response": {
+        "kind": "statistics"
+      }
+    }
+  ]
+}

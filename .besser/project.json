@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "projectId": "9fe4b986-8b0d-4bec-ba5e-38b1c07a3558",
+  "projectName": "PantryPilot",
+  "name_is_default": false,
+  "model": "buml/diagrams.json",
+  "diagrams": [
+    {
+      "type": "ClassDiagram",
+      "id": "aef50861-b54a-40bc-8b56-83960b62c610",
+      "title": "Class Diagram",
+      "sha256": "sha256:b1f5aa55d28ffeac42e95aa85b099ba9ffa8827284dcb75d2d109e5812530de6",
+      "buml_source": "buml/domain_model.py"
+    },
+    {
+      "type": "GUINoCodeDiagram",
+      "id": "bb4b3c7c-4f92-436d-9d2c-949c53b41edd",
+      "title": "GUI Diagram",
+      "sha256": "sha256:3f4065d58964c07f3782502b5c346d6c506f5acd4ff5812506bcbcf80d7e6f41",
+      "buml_source": "buml/gui_model.py"
+    }
+  ],
+  "buml_sources_built": true
+}

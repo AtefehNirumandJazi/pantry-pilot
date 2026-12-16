@@ -1,0 +1,1956 @@
+{
+  "version": "0.1",
+  "id": "8bfb01ac-96ce-4530-84a8-7df037943520",
+  "timestamp": "2026-12-16T13:53:54+00:00",
+  "tool": {
+    "name": "BESSER Web Modeling Editor",
+    "version": "9.0.0"
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "besser_push",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 64,
+              "content_hash": "sha256:39964914c821506caf93ac80a998deee9709fb20aef7fc7439f5fbf980241450"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:besser_push@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/API.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 153,
+              "content_hash": "sha256:4c133f1bdb0a42d95cf79963fdb067a3f101cd0084a08a40d38785a0f8ec5ed0"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/Dockerfile",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 16,
+              "content_hash": "sha256:12384eecf413bbaec3629fd4f4f4e197fc045aa6517020af85954fa84fa84c3f"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/api_contract.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 2380,
+              "content_hash": "sha256:7eed29c3fea5db07cc0f744792d520b2c2d4ba6d5bd9e1b96fb792fc97143322"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/bal_stdlib.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 145,
+              "content_hash": "sha256:1ada1c3c57ec21b2bddf4e08f90fa26ffdcc42021e98f133adbaa78fee4f8b42"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/database.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 139,
+              "content_hash": "sha256:f1cad703f3170149cbf2e571a5b9d6bcbd62ded38fbbb1b91615ff8d2132be26"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/main_api.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 317,
+              "content_hash": "sha256:c1931529a82b359c671fba7bb821ed74f084102e6bc734c13d7a3e3fe285b698"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/pydantic_classes.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 101,
+              "content_hash": "sha256:7849eaa57598fd74567b82a86a21c4f82228ab3a05c99315d42c76c8c77d2699"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/requirements.txt",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 6,
+              "content_hash": "sha256:659bd56f8b8150701992e4a514a04ba61d2b591066be3c86b5915beb1f26f28d"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/dietarylabel.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 356,
+              "content_hash": "sha256:8b4b6cb80e12c70fe678a168c939ee8c0eb008a57be70feb6ab95263920d9809"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/ingredient.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 328,
+              "content_hash": "sha256:629d98fb71e304607dac5a12760747b6e308d6bbb145b07f7895611d32d16f04"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/mealplan.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 285,
+              "content_hash": "sha256:dd83fcd17e4db13f837ba694ce8d205b4efbe0b7fa26fa38716e206714ec8014"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/pantryitem.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 304,
+              "content_hash": "sha256:8ad8401a1c89f24df573840e8a5818f573d77bf5b8276d1583d129ffecf5eb00"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/plannedmeal.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 239,
+              "content_hash": "sha256:02966177525ee0837b74902602283ce4293761f5fe9f29132d5ae0b339707339"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/recipe.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 487,
+              "content_hash": "sha256:bf1650254c1fa49f38075bd31d27a3c327ec605258c05ce65fba8c97cf7b6faa"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/routers/recipeingredient.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 256,
+              "content_hash": "sha256:98aad974d7feb00f9299d0d27ff008a4a047d849ef95e066d948430b2b94ea72"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "backend/sql_alchemy.py",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 169,
+              "content_hash": "sha256:fd3b46b5834cde212edffc2cddb49451e5d568df3c0a55e7f31bdf73c7abb7e2"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "docker-compose.yml",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 29,
+              "content_hash": "sha256:c07ca1e520bdb03f2000ce7161e7c0110c6619509b60cdfb2df6cd62f0f10629"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/.env",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 2,
+              "content_hash": "sha256:a526bcd7ead2d108d87c05a7fe4c7a4f00159b2e93a091336feb5dec0798e96b"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/.env.production",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 5,
+              "content_hash": "sha256:88dc658fa1244d698f41c2cbc6c289fab0263c2223e9c733cf1686c7f25ca98a"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/.gitignore",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 23,
+              "content_hash": "sha256:e4cbbecb6adb9db745352546bfb9723f1c5c53bb4f7e07be128198540ecbc08e"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 20,
+              "content_hash": "sha256:41076adc5e6b07ee7ae1373ebb14031507568c7b00d23fabfb9013f44234f723"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/README.md",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 28,
+              "content_hash": "sha256:10867830645f74b0e8a6f0fd8652b82ba40cf1e87b0512cd7a3df37ddf77d003"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/index.html",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 17,
+              "content_hash": "sha256:ad4354a2c64e3ef625678c728c5d1d7688eaa7a08df28edc05a2929957b82448"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/package.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 41,
+              "content_hash": "sha256:e34a36d648fa907cb7a3a62a7e61c04bd97265257db61720dfb68325fec108be"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 38,
+              "content_hash": "sha256:b11462a4b2dcd700298eb29e831f53fa12f84740d9ee72d67ab5913015665a24"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/api/generated/client.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 430,
+              "content_hash": "sha256:6a54294eb9761abc70f11c5f39f1fe524cc56cb0a287c7a7241d15c22bde9761"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/api/generated/types.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 203,
+              "content_hash": "sha256:6379b6a59e83d163993701dbbb95ac1bb2c9cc8b0cfc363696f905385cd0f831"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/InputComponents.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 423,
+              "content_hash": "sha256:f8b1fde65bd51d1b1a14c689888bb0038dda84b4f311322cb314c1bd98b044c9"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/MethodButton.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 905,
+              "content_hash": "sha256:e180230ed5ab3252ea7ddc45061e376d474c40ed8663eee4256916bca6fa1c69"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/BarChartComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 220,
+              "content_hash": "sha256:97ecbd77cc42c5d6e223c9cd0fe4df53f0c9809efbfbb3b79211e80eb9842ec6"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/LineChartComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 258,
+              "content_hash": "sha256:0f25bc6dd1b66fc0c3374346f05381079475fd7d37e893639267daaa70d63ad0"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/MetricCardComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 126,
+              "content_hash": "sha256:ca7a6892a83e344ac09fa1ae21bac99fa4e948fb1d181eb930b9ba1188e71316"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/PieChartComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 175,
+              "content_hash": "sha256:da40604336fb71e99632a47df4c30aed4f8511b4864efa140024b2e8b3238422"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/RadarChartComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 176,
+              "content_hash": "sha256:2385024dd3435aad9ba322c6217591265d614f1136cd30662e26308acf96e0e9"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/charts/RadialBarChartComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 138,
+              "content_hash": "sha256:2ef4ff810061f2b8ef510bef08eecfdaaf5d677c418985cfd1ff1697b67926b1"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/ChartBlock.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 315,
+              "content_hash": "sha256:67873d6542b75b3051cf993bf911057218eca07521b63df828b8d4cdd6be9934"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/CrudButton.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 70,
+              "content_hash": "sha256:c89487c2c4178824bc1edd1122ecf8b85c4ccb0e69f45db9836f76e41134a9ca"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/DataListBlock.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 48,
+              "content_hash": "sha256:5716584aaa19a16df26f8a910c7193faa8ae71f23ac52a4003e083949ab9c520"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/FormBlock.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 127,
+              "content_hash": "sha256:e66161f993417858c7d2a159e5397fb89adec0dfeb650bea647b8d6ae1e70b24"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/LookupSelect.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 48,
+              "content_hash": "sha256:523feb8c6856e53f0e29d5a819a77b11a44d582329ac353000d445a84854a418"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/MetricCardBlock.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 70,
+              "content_hash": "sha256:f99158bcc72f32caf867d56bc8a3f87a865d41c8a6bd7ebc430e2d30cf6e667c"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/ReadAloud.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 29,
+              "content_hash": "sha256:d96307dd64fe29da5a597da4601a9a0a89cd09bd3549be5f1a45fc5f946350ca"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/TableBlock.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 93,
+              "content_hash": "sha256:6fcceab619e2e5d432eaeb15cc78b74e4812bfb42758228d969a7f15a4074669"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/aggregate.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 55,
+              "content_hash": "sha256:d3a6440992c30da1bfae9c85d38ba4afb040cf993d834b034db3b53a297d1677"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/bindingData.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 399,
+              "content_hash": "sha256:36e50e614126401a9493f36cd0c1f80829cdfc1faf3be82a1e826944a52a6b50"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/dataVersion.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 23,
+              "content_hash": "sha256:222fc375ce67794d3043ae7e8a96d3a0c6e85fe485bf75536f684cde597f9b8b"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/humanize.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 61,
+              "content_hash": "sha256:6afda7259ea319bf098ca2cb57a96f7fc900fed9f9591ba40e278dad446fb584"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/runtime/lookup.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 46,
+              "content_hash": "sha256:1bc183189071deb93c866089696136599911a797d7a84b3adaae582a00dc9d13"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/table/ColumnFilter.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 347,
+              "content_hash": "sha256:84c2bdbf173b478d48d71f52b203f3c902c46b2c070a5367814f8d597717c8a7"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/table/ColumnSort.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 41,
+              "content_hash": "sha256:ecb3c72ce4ddcedacbda6ec440e85bc9e75f797b5391da866926cfbbe9a6aff1"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/table/TableComponent.css",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 70,
+              "content_hash": "sha256:8d1a300d78a686babb865636851652b9e52d2701d3fb0fc370221d8c15beadbe"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/components/table/TableComponent.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 1978,
+              "content_hash": "sha256:7835bd9a89b703e4bd8f05214232e21cc110ee1ce44180661ce66581ba878319"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/contexts/TableContext.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 117,
+              "content_hash": "sha256:5e369e9f6fb88402f30a855413a349933ecb264903bda3ba6ec58bed095b813d"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/design.css",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 84,
+              "content_hash": "sha256:369f2a11bf834c91b616265619f813d44cd874d2b99c6635b9a105289d2458e5"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/extensions.runtime.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 156,
+              "content_hash": "sha256:aceb67e9310f1f5e2b2482fc508a2d680ea989261ea11200487f924630aa8d74"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/index.css",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 29,
+              "content_hash": "sha256:bcbfd4cf1882bce883288c7042f1400e8e13ea526913275d1c896941d3e640da"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/index.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 17,
+              "content_hash": "sha256:9124114820611d3b2af7c6764320a6538fa86e84af2581012deb1a72a15de50c"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/Dashboard.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 260,
+              "content_hash": "sha256:6ea5e41be3bbaa1b141afbc62047e9ce044afc8ba64b4cafe105b5bfd3f220ac"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/Ingredients.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 236,
+              "content_hash": "sha256:416ea5e56acb2decb11336aba94db45dfbd283616161ad89249a720924b6c586"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/MealPlan.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 209,
+              "content_hash": "sha256:6a29bb34fc9398768ab1734a89e801d15791afffcad04ce9a6f9136945877d2f"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/Pantry.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 212,
+              "content_hash": "sha256:880ff2a18bde977ed373e97c45250310d93ecc53520604006dde5875661f3cf4"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/Recipes.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 365,
+              "content_hash": "sha256:c85c5eaf795e436aea8761ca8e835ae75f054684784f5e7fc20793b10b9a29d4"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/pages/ShoppingList.tsx",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 260,
+              "content_hash": "sha256:886879e1af5be551c05d275da8cf2741c3edf25eb4d147d38eeef068c6036915"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/src/react-app-env.d.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 9,
+              "content_hash": "sha256:fd0952353637e6a2d34aa53c167f5fc0f5968bec87eae6c9a0870715882f8b9d"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 29,
+              "content_hash": "sha256:4b89e13060d4c38e47802e571d1c98729de0dc8806c3a4a8ef10e505270fcc1b"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 14,
+              "content_hash": "sha256:f5af9e4652479e7acb2779ddc180fd386e57e912e90659793955467a5239e353"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "render.yaml",
+      "conversations": [
+        {
+          "contributor": {
+            "type": "unknown",
+            "org.besser-pearl": {
+              "kind": "generator",
+              "generator": "web_app",
+              "besser_version": "9.0.0"
+            }
+          },
+          "ranges": [
+            {
+              "start_line": 1,
+              "end_line": 32,
+              "content_hash": "sha256:1995fdf91f6c539b54bd1b3f3ac087478ad6a7705edce4c5c9e07ac87257a149"
+            }
+          ],
+          "related": [
+            {
+              "type": "generator",
+              "url": "urn:besser:generator:web_app@9.0.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "org.besser-pearl": {
+      "run_id": "829b5ee997154b5a98bfbc96b3b96717",
+      "lines": {
+        "generator": 14851,
+        "ai": 0,
+        "human": 0,
+        "unknown": 0,
+        "package_manager": 0,
+        "ai_external": 0
+      },
+      "bytes": {
+        "generator": 575730,
+        "ai": 0,
+        "human": 0,
+        "unknown": 0,
+        "package_manager": 0,
+        "ai_external": 0
+      },
+      "files": {
+        "generator": 68,
+        "ai": 0,
+        "human": 0,
+        "unknown": 0,
+        "package_manager": 0,
+        "ai_external": 0,
+        "mixed": 0
+      },
+      "base_generator": "web_app",
+      "run": {
+        "kind": "generate",
+        "run_id": "829b5ee997154b5a98bfbc96b3b96717",
+        "generator": "web_app",
+        "options": {
+          "target": "webapp"
+        },
+        "besser_version": "9.0.0",
+        "at": "2026-12-16T13:53:54+00:00"
+      }
+    }
+  }
+}
